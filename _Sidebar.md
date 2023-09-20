@@ -5,7 +5,7 @@
     💬 데일리 스크럼
   </summary>
   <ul>
-   <li><a href="/">날짜</a></li>
+   <li><a href="https://github.com/gym-carry/myTeam/wiki/9.20(%EC%88%98)-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">9/20</a></li>
   </ul>
  </details>
 
